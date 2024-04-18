@@ -1,0 +1,1 @@
+16/04/2024: Primera reunión del equipo para relevamiento de situación actual y mejoras futuras
