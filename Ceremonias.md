@@ -79,3 +79,29 @@
 
 * Se hace una checklist de las tareas finalizadas y las tareas pendientes necesarias para cumplir con el sprint
 * Se plantean tareas de alta importancia de finalización
+
+
+# 03/06 - reunión retrospective cierre sprint 2
+
+## Participantes de la reunión:
+
+* nicolas lucero
+* ariel peralta
+* juan ignacio naveda
+* elias giannantonio
+* candela neil
+* fernando juarez
+* fernando vidaurre
+* mauricio arce
+* trinidad benegas
+* tomas duro
+
+## Resultados: 
+
+* cierre de sprint
+* repaso de tareas asignadas
+* corrección de bugs
+* cierre de issues
+* retoques finales para presentación de la app movil
+* chequeo de diagramas y documentacion 
+* arreglo de 'detalles' en el aspecto visual
