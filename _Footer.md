@@ -34,3 +34,6 @@ RestoApp es desarrollado y mantenido por el equipo de _restoApp Devs_.
 ---
 
 **RestoApp** © 2024. Todos los derechos reservados.
+
+
+**RestoApp** © 2024. Todos los derechos reservados.
