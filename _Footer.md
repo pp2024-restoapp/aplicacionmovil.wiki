@@ -28,7 +28,7 @@ Para más detalles sobre cómo contribuir, revisa nuestra [Guía de Contribució
 RestoApp es desarrollado y mantenido por el equipo de _restoApp Devs_.
 
 <p align="center">
-  <img src="https://drive.google.com/file/d/1Ou6Eg26mU8EeIYg30nzxNbf544yRWRpU/view?usp=sharing" alt="Logo del restoApp" width="200">
+  <img src=`https://drive.google.com/file/d/1Ou6Eg26mU8EeIYg30nzxNbf544yRWRpU/view?usp=sharing` alt="Logo del restoApp" width="200">
 </p>
 
 ---
