@@ -20,3 +20,16 @@ Accede fácilmente a nuestra página web directamente desde la aplicación para 
 Comodidad: Gestiona todas tus necesidades gastronómicas desde la palma de tu mano.
 Eficiencia: Ahorra tiempo reservando tu mesa y explorando nuestro menú antes de llegar al restaurante.
 Interactividad: Interactúa con nuestras ofertas y mantente actualizado con las últimas novedades del restaurante.
+
+### **Integrantes**:
+
+Nicolás Alejandro Lucero (Dev/Scrum Master)
+Elias Anael Giannantonio (Desarrollador)
+Candela Iara Neil (Desarrollador)
+Julio Fernando Vidaurre (Desarrollador)
+Fernando Esteban Juarez (Desarrollador)
+Mariana Trinidad Benegas (Desarrollador)
+Ariel Roberto Peralta (Desarrollador)
+Mauricio Joaquín Arce (Desarrollador)
+Tomas Duro (Desarrollador)
+Juan Ignacio Naveda (Desarrollador)
