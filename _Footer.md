@@ -3,8 +3,8 @@
 Para consultas, sugerencias o soporte técnico, por favor contacta con nosotros a través de:
 
 - **Correo electrónico:** support@restoapp.com
-- **Teléfono:** +123 456 7890
-- **Dirección:** Calle de la Comida, 123, Ciudad, País
+- **Teléfono:** +5493517594781
+- **Dirección:** Maipu 145, Cordoba, Argentina
 
 ---
 
@@ -13,7 +13,7 @@ Para consultas, sugerencias o soporte técnico, por favor contacta con nosotros 
 ¡Nos encantaría recibir tus contribuciones! Si deseas contribuir al proyecto, por favor sigue estos pasos:
 
 1. Haz un fork del repositorio.
-2. Crea una nueva rama (`git checkout -b feature/nueva-funcionalidad`).
+2. Crea una nueva rama (`git checkout -b feature/develop`).
 3. Realiza los cambios necesarios y haz commits (`git commit -am 'Agrega nueva funcionalidad'`).
 4. Envía tus cambios al repositorio remoto (`git push origin feature/nueva-funcionalidad`).
 5. Abre un Pull Request.
