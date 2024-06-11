@@ -1,4 +1,4 @@
-BIENVENIDO A NUESTRA APLICACION MOVIL _restoApp_ !!
+# BIENVENIDO A NUESTRA APLICACION MOVIL _restoApp_ !!
 
 <p align="center">
   <img src="https://github.com/pp2024-restoapp/aplicacionmovil/blob/main/app/src/main/res/drawable/logo.png" alt="Logo de restoApp" width="200">
@@ -6,7 +6,7 @@ BIENVENIDO A NUESTRA APLICACION MOVIL _restoApp_ !!
 
 _RestoApp es la aplicación móvil definitiva para disfrutar de una experiencia gastronómica sin igual en nuestro restaurante. Con un diseño intuitivo y funcionalidades avanzadas, RestoApp te permite explorar nuestro delicioso menú, reservar mesas con facilidad y acceder a información adicional a través de nuestra página web. Descubre cómo RestoApp transforma tu visita a nuestro restaurante en una experiencia única y conveniente._
 
-**Características Principales**:
+## **Características Principales**:
 * Catálogo de Comidas:
 Explora nuestro extenso catálogo de comidas con descripciones detalladas, ingredientes, precios y fotos de alta calidad. Encuentra tus platos favoritos y descubre nuevas delicias con solo unos toques en la pantalla.
 
