@@ -28,7 +28,7 @@ Para más detalles sobre cómo contribuir, revisa nuestra [Guía de Contribució
 RestoApp es desarrollado y mantenido por el equipo de _restoApp Devs_.
 
 <p align="center">
-  <img src='https://github.com/pp2024-restoapp/aplicacionmovil/blob/main/app/src/main/res/drawable/logo.png' alt="Logo del restoApp" width="200">
+  <img src=['https://github.com/pp2024-restoapp/aplicacionmovil/blob/main/app/src/main/res/drawable/logo.png'](https://github.com/pp2024-restoapp/aplicacionmovil/blob/main/app/src/main/res/drawable/logo.png) alt="Logo del restoApp" width="200">
 </p>
 
 ---
