@@ -4,7 +4,7 @@ Para consultas, sugerencias o soporte técnico, por favor contacta con nosotros 
 
 - **Correo electrónico:** support@restoapp.com
 - **Teléfono:** +5493517594781
-- **Dirección:** Maipu 145, Cordoba, Argentina
+- **Dirección:** Cordoba, Argentina
 
 ---
 
@@ -28,7 +28,7 @@ Para más detalles sobre cómo contribuir, revisa nuestra [Guía de Contribució
 RestoApp es desarrollado y mantenido por el equipo de _restoApp Devs_.
 
 <p align="center">
-  <img src='https://drive.google.com/file/d/1Ou6Eg26mU8EeIYg30nzxNbf544yRWRpU/view?usp=sharing' alt="Logo del restoApp" width="200">
+  <img src='https://github.com/pp2024-restoapp/aplicacionmovil/blob/main/app/src/main/res/drawable/logo.png' alt="Logo del restoApp" width="200">
 </p>
 
 ---
