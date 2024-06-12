@@ -11,25 +11,25 @@ _RestoApp es la aplicación móvil definitiva para disfrutar de una experiencia 
 Explora nuestro extenso catálogo de comidas con descripciones detalladas, ingredientes, precios y fotos de alta calidad. Encuentra tus platos favoritos y descubre nuevas delicias con solo unos toques en la pantalla.
 
 * Reservas de Mesas:
-Olvídate de las largas esperas. Con RestoApp, puedes reservar tu mesa de manera rápida y sencilla. Elige la fecha, hora y el número de personas, y asegura tu lugar en nuestro restaurante en cuestión de segundos.
+Olvidáte de las largas esperas. Con RestoApp, podés reservar tu mesa de manera rápida y sencilla. Elejí la fecha, hora y el número de personas, y asegura tu lugar en nuestro restaurante en cuestión de segundos.
 
 * Direccionamiento a la Página Web:
-Accede fácilmente a nuestra página web directamente desde la aplicación para obtener información adicional sobre eventos especiales, promociones y mucho más. Mantente informado y aprovecha al máximo todo lo que ofrecemos.
+Accedé fácilmente a nuestra página web directamente desde la aplicación para obtener información adicional sobre eventos especiales, promociones y mucho más. Mantenéte informado y aprovecha al máximo todo lo que ofrecemos.
 
 * Beneficios de Usar RestoApp:
-Comodidad: Gestiona todas tus necesidades gastronómicas desde la palma de tu mano.
-Eficiencia: Ahorra tiempo reservando tu mesa y explorando nuestro menú antes de llegar al restaurante.
-Interactividad: Interactúa con nuestras ofertas y mantente actualizado con las últimas novedades del restaurante.
+_Comodidad_: Gestiona todas tus necesidades gastronómicas desde la palma de tu mano.
+_Eficiencia_: Ahorrá tiempo reservando tu mesa y explorando nuestro menú antes de llegar al restaurante.
+_Interactividad_: Interactúa con nuestras ofertas y mantenéte actualizado con las últimas novedades del restaurante.
 
 ### **Integrantes**:
 
-Nicolás Alejandro Lucero (Dev/Scrum Master)
-Elias Anael Giannantonio (Desarrollador)
-Candela Iara Neil (Desarrollador)
-Julio Fernando Vidaurre (Desarrollador)
-Fernando Esteban Juarez (Desarrollador)
-Mariana Trinidad Benegas (Desarrollador)
-Ariel Roberto Peralta (Desarrollador)
-Mauricio Joaquín Arce (Desarrollador)
-Tomas Duro (Desarrollador)
-Juan Ignacio Naveda (Desarrollador)
+- Nicolás Alejandro Lucero (Dev/Scrum Master)
+- Elias Anael Giannantonio (Desarrollador)
+- Candela Iara Neil (Desarrollador)
+- Julio Fernando Vidaurre (Desarrollador)
+- Fernando Esteban Juarez (Desarrollador)
+- Mariana Trinidad Benegas (Desarrollador)
+- Ariel Roberto Peralta (Desarrollador)
+- Mauricio Joaquín Arce (Desarrollador)
+- Tomas Duro (Desarrollador)
+- Juan Ignacio Naveda (Desarrollador)
