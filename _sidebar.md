@@ -1,5 +1,4 @@
-## 
-_El ide :_
+## sidebar:
 
 ![Logo de Angular](https://drive.google.com/uc?export=view&id=1_NF4ZniAtcubO2evgFtQgIuPjeALLNH4)
 
